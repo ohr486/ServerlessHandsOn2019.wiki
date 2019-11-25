@@ -4,3 +4,5 @@
 
 * 解説
 * Cloud9環境セットアップ
+* SampleAppの作成
+* SampleAppのServerless化
