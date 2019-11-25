@@ -7,3 +7,4 @@
 * [3.ローカル環境セットアップ](3.ローカル環境セットアップ)
 * [4.SampleAppの作成](4.SampleAppの作成)
 * [5.SampleAppのServerless化](5.SampleAppのServerless化)
+* [6.応用編](6.応用編)
