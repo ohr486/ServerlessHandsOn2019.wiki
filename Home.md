@@ -2,7 +2,7 @@
 
 ## コンテンツ
 
-* 解説
-* Cloud9環境セットアップ
+* [解説](https://docs.google.com/presentation/d/1ecO4p8mjpAzZdcxriOvFH6bakX9mMjtMhN23nno6zsU/edit)
+* [Cloud9環境セットアップ](https://docs.google.com/presentation/d/1ecO4p8mjpAzZdcxriOvFH6bakX9mMjtMhN23nno6zsU/edit)
 * SampleAppの作成
 * SampleAppのServerless化
