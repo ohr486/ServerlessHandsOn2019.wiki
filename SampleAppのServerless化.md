@@ -1,0 +1,1 @@
+# SampleAppのServerless化
